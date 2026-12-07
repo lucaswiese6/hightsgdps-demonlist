@@ -4,7 +4,7 @@
     "author": "Gamer Boy",
     "creators": ["Gamer Boy"],
     "verifier": "Gamer Boy",
-    "verification": "",
+    "verification": "https://www.youtube.com/watch?v=wdIvQe8IYfs",
     "percentToQualify": 86,
     "records": [
         {
@@ -12,6 +12,12 @@
             "link": "",
             "percent": 100,
             "hz": 300
+        },
+        {
+            "user": "BurgerFan27",
+            "link": "https://www.youtube.com/watch?v=wdIvQe8IYfs",
+            "percent": 100,
+            "hz": 144
         }
     ]
 }
