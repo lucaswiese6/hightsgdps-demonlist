@@ -4,7 +4,7 @@
     "author": "EthanDemon",
     "creators": ["EthanDemon"],
     "verifier": "EthanDemon",
-    "verification": "",
+    "verification": "https://www.youtube.com/watch?v=XkyDfMDcc10",
     "percentToQualify": 62,
     "records": [
         {
@@ -28,7 +28,13 @@
         {
             "user": "Gamer Boy",
             "link": "",
-            "percent": 85,
+            "percent": 100,
+            "hz": 288
+        },
+        {
+            "user": "AmethystGD",
+            "link": "https://medal.tv/games/requested/clips/o2kxRwAXTdH_MaHiO?invite=cr-MSxpblIsMzg1NTM5NTcx",
+            "percent": 100,
             "hz": 288
         }
     ]
