@@ -1,0 +1,18 @@
+{
+    "id": 1799,
+    "name": "FireSongWithMaxson",
+    "author": "BurgerFan27",
+    "creators": ["BurgerFan27", "SolidSnake"],
+    "verifier": "BurgerFan27",
+    "verification": "https://www.youtube.com/watch?v=mVg9cfiNPr0",
+    "percentToQualify": 35,
+    "password": "Not 7774",
+    "records": [
+        {
+            "user": "Steive",
+            "link": "",
+            "percent": 100,
+            "hz": 246
+        }
+    ]
+}
