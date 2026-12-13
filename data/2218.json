@@ -1,0 +1,18 @@
+{
+    "id": 2218,
+    "name": "Criminal",
+    "author": "Fluffy1204",
+    "creators": ["Fluffy1204", "Gamer Boy"],
+    "verifier": "Fluffy1204",
+    "verification": "https://www.youtube.com/watch?v=L1lmvEnBt1M",
+    "percentToQualify": 63,
+    "password": "0206",
+    "records": [
+        {
+            "user": "Gamer Boy",
+            "link": "https://youtu.be/idil7WSKQPo",
+            "percent": 100,
+            "hz": 300
+        }
+    ]
+}
