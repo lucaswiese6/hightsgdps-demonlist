@@ -9,9 +9,15 @@
     "records": [
         {
             "user": "AVA",
+            "link": "https://www.youtube.com/watch?v=GWxP27PL1vU&list=PLXbrIVx87A9E&index=3",
+            "percent": 100,
+            "hz": 360
+        },
+        {
+            "user": "Gamer Boy",
             "link": "",
             "percent": 43,
-            "hz": 360
+            "hz": 288
         }
     ]
 }
