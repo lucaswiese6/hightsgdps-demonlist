@@ -1,0 +1,17 @@
+{
+    "id": 2254,
+    "name": "Blaudbarthed",
+    "author": "emanner",
+    "creators": ["emanner"],
+    "verifier": "emanner",
+    "verification": "https://www.youtube.com/watch?v=OG-ZFCDrD-I",
+    "percentToQualify": 81,
+    "records": [
+        {
+            "user": "Gamer Boy",
+            "link": "https://www.youtube.com/watch?v=UZCBa9avjPY",
+            "percent": 100,
+            "hz": 288
+        }
+    ]
+}
