@@ -54,6 +54,12 @@
             "link": "https://www.youtube.com/watch?v=ojWSz9dtDVs",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "AVA",
+            "link": "",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
